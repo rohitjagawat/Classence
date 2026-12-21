@@ -57,3 +57,35 @@ hr { border-color: var(--line) !important; }
  .classence-footer { flex-direction:column; }
 }
 @media(prefers-reduced-motion:reduce) { * { scroll-behavior:auto !important; } }
+
+/* Streamlit renders button labels inside nested markdown elements. */
+button[data-testid="stBaseButton-primary"],
+button[kind="primary"], button[kind="primaryFormSubmit"] {
+  background: #20563f !important;
+  border-color: #20563f !important;
+  color: #ffffff !important;
+}
+button[data-testid="stBaseButton-primary"] *,
+button[kind="primary"] *, button[kind="primaryFormSubmit"] * {
+  color: #ffffff !important;
+}
+button[data-testid="stBaseButton-secondary"],
+button[kind="secondary"], button[kind="secondaryFormSubmit"] {
+  background: #ffffff !important;
+  border-color: #9caf9f !important;
+  color: #183b2b !important;
+}
+button[data-testid="stBaseButton-secondary"] *,
+button[kind="secondary"] *, button[kind="secondaryFormSubmit"] * {
+  color: #183b2b !important;
+}
+button[data-testid="stBaseButton-tertiary"] *,
+button[kind="tertiary"] * { color: #365c46 !important; }
+[data-testid="stSelectbox"] [data-baseweb="select"] > div,
+[data-testid="stSelectbox"] [data-baseweb="select"] input {
+  background: #ffffff !important;
+  color: #18362b !important;
+}
+[data-testid="stSelectbox"] [data-baseweb="select"] > div * {
+  color: #18362b !important;
+}
