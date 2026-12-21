@@ -72,6 +72,14 @@ def student_dashboard():
     attended = sum(bool(log.get('is_present')) for log in logs)
     overview[2].metric('Attendance rate', f'{100 * attended / len(logs):.0f}%' if logs else '—')
     st.space()
+    st.caption("ATTENDANCE OVERVIEW")
+    overview = st.columns(3)
+    overview[0].metric("Enrolled subjects", len(subjects))
+    overview[1].metric("Classes recorded", len(logs))
+    attended = sum(bool(log.get("is_present")) for log in logs)
+    overview[2].metric("Attendance rate", f"{100 * attended / len(logs):.0f}%" if logs else "—")
+    st.space()
+
     cols = st.columns(2)
     for i, sub_node in enumerate(subjects):
         sub = sub_node['subjects']

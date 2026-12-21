@@ -53,6 +53,7 @@ def teacher_dashboard():
     st.space()
 
     st.caption("TEACHER WORKSPACE")
+    st.caption("TEACHER WORKSPACE")
     if "current_teacher_tab" not in st.session_state:
         st.session_state.current_teacher_tab = 'take_attendance'
     tab1, tab2, tab3 = st.columns(3)
