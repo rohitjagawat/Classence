@@ -165,3 +165,18 @@ hr { border-color: var(--line) !important; }
   .recognition-intro > .eyebrow { grid-column: auto; }
   .feature-grid > div + div { border-top: 1px solid #cdd8c0; padding-top: 16px; }
 }
+/* Workspace dashboard */
+[data-testid="stMetric"] {
+  background: linear-gradient(135deg, #ffffff, #eef4e8);
+  border: 1px solid #d9e3d4; border-radius: 18px; padding: 20px;
+}
+[data-testid="stMetricValue"] { color: #235b47; font-weight: 600; }
+.subject-heading {
+  background: linear-gradient(110deg, #eaf1e2, #f7f9f2);
+  padding: 20px; border-radius: 14px;
+}
+.subject-stats { gap: 12px; border: 0; padding: 14px 0; }
+.subject-stat { flex: 1; background: #f2f5ed; padding: 14px; border-radius: 12px; }
+[data-testid="stExpander"] { background: white; border-radius: 14px; }
+[data-testid="stDialog"] [role="dialog"] { box-shadow: 0 20px 60px #183c2526; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 18px; }
